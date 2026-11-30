@@ -15,3 +15,4 @@
 - 2026-11-29 | ingest | skill-autodev 完整离线 + 端到端验收 | ~ topics/skill-self-evolution-loop-architecture（补模型可调度性与依赖入口预检）, + raw daily/2026-11-29
 - 2026-11-29 | ingest | skill-autodev 网页前端逐项回归 | ~ topics/skill-self-evolution-loop-architecture（补真实浏览器回归与网关错误呈现）, ~ raw daily/2026-11-29
 - 2026-11-30 | ingest | 干净检出验证部署依赖 | 更新 Skill 自进化闭环架构的运行器和模型网关迁移检查，补当日 raw 与索引
+- 2026-11-30 | ingest | 代提交的 Git 署名排查 | 当日 raw 与 Coding Agent 运行契约页补充作者、提交者和推送账号的区别

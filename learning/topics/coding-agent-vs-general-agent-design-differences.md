@@ -1,6 +1,7 @@
 # Coding Agent 与通用 Agent 的区别（按层比较，基于 2026-11 源码核查）
 
 - **日期**：2026-11-26（本版替换同日早先版本，早先版本的多条结论经源码核查不成立）
+- **更新**：2026-11-30
 - **领域**：AI Agent 架构 / Coding Agent / Harness 设计
 - **状态**：`learning`
 - **样本**：coding agent 取 OpenCode v1.19.6、Codex CLI；通用 agent 取 OpenClaw 2026.11.10、Hermes Agent（main），DeerFlow 2.0 作旁证
@@ -45,6 +46,7 @@
 
 ## 5. 用于 skill 自动开发流水线时（补充）
 
+- Agent 代用户创建新提交时，核对仓库生效的 Git 姓名和邮箱，不能借用上一条提交的作者。推送账号、Git 作者和提交者可以不同；用 `git log --format=fuller` 查后两者。平台若校验提交者，可在本仓库单独配置 `committer.name`、`committer.email`，作者保留用户指定的署名。在团队仓库只操作用户指定的分支；改写受限时，不自行创建替代分支。经同意可撤销再重提，核对前后文件树相同；旧记录会保留，整组评审合入后才会改变目标分支。见[署名排查](../../reviews/daily/2026-11-30.md)。
 - 没有对比证据表明 coding agent 在 skill 开发上效果更好；跨 harness 的公开数据只比较了 coding agent 之间。
 - 通用 agent 也提供面向 CI 的单次无头模式：OpenClaw `openclaw agent exec`（临时状态目录、`--isolated`、`--json` 最终汇总），Hermes `hermes chat --oneshot --format stream-json`（逐次工具调用事件，`--safe-mode` 关闭个人配置、记忆、插件、MCP）。
 - OpenCode 做隔离反而要手工拼（XDG 目录、`OPENCODE_DISABLE_*`、git init 挡 AGENTS.md、占位 node_modules），"coding agent 配置更省事"不成立。
