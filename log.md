@@ -14,3 +14,4 @@
 - 2026-11-28 | ingest | skill loop 整条链路本机跑通（基线 73.66 → r001 83.34），develop 上游中断续会话机制 | ~ topics/skill-self-evolution-loop-architecture（第 3 节补"上游中断续会话"）, + raw daily/2026-11-28
 - 2026-11-29 | ingest | skill-autodev 完整离线 + 端到端验收 | ~ topics/skill-self-evolution-loop-architecture（补模型可调度性与依赖入口预检）, + raw daily/2026-11-29
 - 2026-11-29 | ingest | skill-autodev 网页前端逐项回归 | ~ topics/skill-self-evolution-loop-architecture（补真实浏览器回归与网关错误呈现）, ~ raw daily/2026-11-29
+- 2026-11-30 | ingest | 干净检出验证部署依赖 | 更新 Skill 自进化闭环架构的运行器和模型网关迁移检查，补当日 raw 与索引
