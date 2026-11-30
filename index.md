@@ -33,7 +33,7 @@
 | 2026-11-25 | [ARR 论文 Rebuttal 实验与口径策略](./decisions/2026-11-25-arr-rebuttal-strategy.md) | `decided` | 零新增 API 成本挖掘 12 组缓存做统计检验与对照基线，只送强正向证据 | 2026-12-15 | 待验证 |
 | 2026-11-27 | [skill 自进化框架的网页层：复用 CLI 的薄壳](./decisions/2026-11-27-skill-autodev-web-thin-shell.md) | `decided` | 标准库 http.server + 原生 JS；建任务调 CLI 函数、跑循环起子进程、进度读流水线落盘文件，不另建服务和状态存储 | 2026-12-27 | 待验证 |
 | 2026-11-27 | [记忆库改用 LLM Wiki 模式](./decisions/2026-11-27-llm-wiki-memory-model.md) | `decided` | raw/wiki 分层、单一 index、操作 log、lint 巡检；wiki 页按“东西”组织先更新再新建，原则条数设上限 | 2026-12-27 | 待验证 |
-| 2026-11-30 | [个人工作流插件先做本地优先的 ContextDock](./decisions/2026-11-30-contextdock-plugin.md) | `proposed` | Chrome 扩展捕获上下文，本地 Agent 结构化并经确认写入 Markdown 记忆；一周 MVP 后回看真实使用 | 2026-12-14 | 待验证 |
+| 2026-11-30 | [个人工作流插件先做本地优先的 ContextDock](./decisions/2026-11-30-contextdock-plugin.md) | `decided` | Chrome 扩展捕获上下文，本地 Agent 结构化并经确认写入 Markdown 记忆；一周 MVP 后回看真实使用 | 2026-12-14 | 待验证 |
 
 ## 综合页（Syntheses：周复盘 / 专项复盘）
 
