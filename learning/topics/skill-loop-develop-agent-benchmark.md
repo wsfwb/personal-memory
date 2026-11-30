@@ -25,6 +25,9 @@ status: learning
 
 ## 踩坑
 
+- **内部文链权限可能只在浏览器会话生效。** 申请应用权限后，浏览器打开接口可到达服务（GET 返回 404 是 API 路由的正常表现），本地 Python/curl 的 POST 却仍被零信任网关 302 到统一认证页。先用最小请求检查命令行链路；认证未穿透时不要启动整组 Agent，更不能把登录页或 302 计成模型结果。
+
+
 - **压缩摘要放在 assistant 角色会被模型不认。** OpenCode 压缩上下文后把摘要作为 assistant 消息、后接保留的工具调用；Opus 5.5 回答「我看不到之前的工作」并停下。4 条消息即可复现（user「What did we do so far?」→ assistant 摘要 → assistant → user 提问），messages / chat completions 两种接口都一样。对策：给足上下文窗口避免压缩，或换把摘要放在 user / system 角色的 harness。
 - **框架给 agent 设的上下文窗口可能远小于后端实际能力**（配置 200K，实测后端能收约 97 万 token），窗口小会让 agent 在大 skill 上反复压缩、反复重读文件。
 - **上游流在大请求（约 18–23 万 token）时偶发中断**，有的 agent（OpenCode、pi）直接退出，没有重试。
