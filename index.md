@@ -20,7 +20,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | [Skill 自进化闭环架构](./learning/topics/skill-self-evolution-loop-architecture.md) | AI Agent / Skill Loop | `learning` | 7 步迭代的编排边界、无头隔离、模型上限与中断续跑；从干净检出验证运行器和网关依赖，分别检查网页、判官与真实链路 | 2026-11-30 |
 | [Coding Agent 与通用 Agent 的区别](./learning/topics/coding-agent-vs-general-agent-design-differences.md) | AI Agent 架构 | `learning` | 源码核查 OpenCode/Codex/OpenClaw/Hermes：执行内核趋同，差别在运行契约（触发、工作单元、工作区、状态、完成语义、信任边界）；代用户提交时核对 Git 署名 | 2026-11-30 |
-| [Skill Loop 只换 develop agent 的实测](./learning/topics/skill-loop-develop-agent-benchmark.md) | AI Agent / Skill Loop | `learning` | 按请求数与上下文解释用量，用同一输入和反例验证一次修正的效果；区分开发结果、下游执行与判官差异 | 2026-11-30 |
+| [Skill Loop 只换 develop agent 的实测](./learning/topics/skill-loop-develop-agent-benchmark.md) | AI Agent / Skill Loop | `learning` | 按请求次数和历史长度解释用量；用同一错答的单项开关与真实用例告警区分规则收益和总分差异 | 2026-11-30 |
 | [学术 Rebuttal 审校防反驳清单](./learning/topics/academic-rebuttal-audit.md) | 研究方法 | `to-practice` | 绝不编造超出原文 Prompt/公式的事后动机；Prompt/Schema 口径对齐、原论文指标核验、跨审稿人逻辑自洽 | 2026-11-26 |
 
 ## 决策页（Decisions）
