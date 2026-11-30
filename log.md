@@ -16,3 +16,4 @@
 - 2026-11-29 | ingest | skill-autodev 网页前端逐项回归 | ~ topics/skill-self-evolution-loop-architecture（补真实浏览器回归与网关错误呈现）, ~ raw daily/2026-11-29
 - 2026-11-30 | ingest | 干净检出验证部署依赖 | 更新 Skill 自进化闭环架构的运行器和模型网关迁移检查，补当日 raw 与索引
 - 2026-11-30 | ingest | 代提交的 Git 署名排查 | 当日 raw 与 Coding Agent 运行契约页补充作者、提交者和推送账号的区别
+- 2026-11-30 | ingest | develop agent 用量与效果归因 | 在已有实验页区分请求次数、历史长度、检查能力和实际执行，补当日 raw 与索引
