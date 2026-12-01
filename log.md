@@ -27,3 +27,4 @@
 - 2026-12-01 | decide | 评估多模态对话情绪识别论文是否投稿 ICME 2027 | + decisions/2026-12-01-icme-2027-submission, raw daily/2026-12-01, ~ index.md
 - 2026-12-01 | review | 对照论文 PDF 与 rebuttal 制定 ICME 转投补充清单 | ~ decisions/2026-12-01-icme-2027-submission, raw daily/2026-12-01
 - 2026-12-01 | review | 针对 RdNm 复审意见拟写 AC confidential comment | ~ raw daily/2026-12-01
+- 2026-12-01 | ingest | skill-autodev 源码分析与安全边界审计 | ~ topics/skill-self-evolution-loop-architecture, raw daily/2026-12-01
