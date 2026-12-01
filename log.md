@@ -22,3 +22,4 @@
 - 2026-11-30 | decide | 讨论自用且可面试展示的插件方向 | + decisions/2026-11-30-contextdock-plugin, raw daily/2026-11-30, ~ index.md
 - 2026-11-30 | ingest | ContextDock v0.1 在指定项目目录完成最小闭环 | ~ decisions/2026-11-30-contextdock-plugin, raw daily/2026-11-30, ~ index.md
 - 2026-12-01 | ingest | 对照缓存、工具请求和交付版式 | 更新已有实验页与索引，只记通用核验方法
+- 2026-12-01 | ingest | 原生工具集与客户端重试的测量口径 | 补充既有实验页、当日 raw 与索引
