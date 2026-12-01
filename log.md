@@ -21,3 +21,4 @@
 - 2026-11-30 | ingest | 单项开关验证机制 | 在已有实验页补充同一错答的规则开关对照与按真实产物统计告警的方法，更新 raw 与索引
 - 2026-11-30 | decide | 讨论自用且可面试展示的插件方向 | + decisions/2026-11-30-contextdock-plugin, raw daily/2026-11-30, ~ index.md
 - 2026-11-30 | ingest | ContextDock v0.1 在指定项目目录完成最小闭环 | ~ decisions/2026-11-30-contextdock-plugin, raw daily/2026-11-30, ~ index.md
+- 2026-12-01 | ingest | 对照缓存、工具请求和交付版式 | 更新已有实验页与索引，只记通用核验方法
