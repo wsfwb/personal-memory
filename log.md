@@ -28,3 +28,4 @@
 - 2026-12-01 | review | 对照论文 PDF 与 rebuttal 制定 ICME 转投补充清单 | ~ decisions/2026-12-01-icme-2027-submission, raw daily/2026-12-01
 - 2026-12-01 | review | 针对 RdNm 复审意见拟写 AC confidential comment | ~ raw daily/2026-12-01
 - 2026-12-01 | ingest | skill-autodev 源码分析与安全边界审计 | ~ topics/skill-self-evolution-loop-architecture, raw daily/2026-12-01
+- 2026-12-01 | ingest | 五个 Agent 行业一页纸补测与 OpenCode 接入归因 | ~ topics/skill-loop-develop-agent-benchmark, raw daily/2026-12-01
