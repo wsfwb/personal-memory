@@ -25,3 +25,4 @@
 - 2026-12-01 | ingest | 原生工具集与客户端重试的测量口径 | 补充既有实验页、当日 raw 与索引
 - 2026-12-01 | ingest | 反序客户端对照与上游拒绝定位 | 更新既有实验页、索引与当日 raw；仅保留通用方法
 - 2026-12-01 | decide | 评估多模态对话情绪识别论文是否投稿 ICME 2027 | + decisions/2026-12-01-icme-2027-submission, raw daily/2026-12-01, ~ index.md
+- 2026-12-01 | review | 对照论文 PDF 与 rebuttal 制定 ICME 转投补充清单 | ~ decisions/2026-12-01-icme-2027-submission, raw daily/2026-12-01
