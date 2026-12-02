@@ -35,6 +35,7 @@
 | 2026-11-27 | [记忆库改用 LLM Wiki 模式](./decisions/2026-11-27-llm-wiki-memory-model.md) | `decided` | raw/wiki 分层、单一 index、操作 log、lint 巡检；wiki 页按“东西”组织先更新再新建，原则条数设上限 | 2026-12-27 | 待验证 |
 | 2026-11-30 | [个人工作流插件先做本地优先的 ContextDock](./decisions/2026-11-30-contextdock-plugin.md) | `decided` | Chrome 扩展捕获上下文，本地 Agent 结构化并经确认写入 Markdown 记忆；一周 MVP 后回看真实使用 | 2026-12-14 | 待验证 |
 | 2026-12-01 | [将多模态对话情绪识别论文投稿 ICME 2027](./decisions/2026-12-01-icme-2027-submission.md) | `proposed` | 主题高度匹配，先以 Dev 选点和无 Test 依赖口径准备，再决定提交 | 2027-03-31 | 待验证 |
+| 2026-12-02 | [五个 Agent 实验后的统一 Agent 选择](./decisions/2026-12-02-agent-selection.md) | `proposed` | 当前统一推荐 pi，待多任务复测 | 2026-12-16 | 待验证 |
 
 ## 综合页（Syntheses：周复盘 / 专项复盘）
 
