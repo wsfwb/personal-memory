@@ -30,3 +30,4 @@
 - 2026-12-01 | ingest | skill-autodev 源码分析与安全边界审计 | ~ topics/skill-self-evolution-loop-architecture, raw daily/2026-12-01
 - 2026-12-01 | ingest | 五个 Agent 行业一页纸补测与 OpenCode 接入归因 | ~ topics/skill-loop-develop-agent-benchmark, raw daily/2026-12-01
 - 2026-12-02 | learn | 区分未来跟踪计划与已披露事实，纠正日期红线的归因 | ~ topics/skill-loop-develop-agent-benchmark, index.md, raw daily/2026-12-02
+- 2026-12-02 | learn | 跨日重跑分开核验制作日、披露日与未来跟踪日 | ~ topics/skill-loop-develop-agent-benchmark, index.md, raw daily/2026-12-02
