@@ -32,3 +32,4 @@
 - 2026-12-02 | learn | 区分未来跟踪计划与已披露事实，纠正日期红线的归因 | ~ topics/skill-loop-develop-agent-benchmark, index.md, raw daily/2026-12-02
 - 2026-12-02 | learn | 跨日重跑分开核验制作日、披露日与未来跟踪日 | ~ topics/skill-loop-develop-agent-benchmark, index.md, raw daily/2026-12-02
 - 2026-12-02 | decide | 五个 Agent 实验后的统一 Agent 选择，取消场景拆分 | + decisions/2026-12-02-agent-selection, index.md, raw daily/2026-12-02
+- 2026-12-02 | learn | 记录模型协议适配的工具回传、流式结束和用量验收办法 | ~ topics/skill-self-evolution-loop-architecture, raw daily/2026-12-02, index.md
